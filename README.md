@@ -1,5 +1,20 @@
 # The Liquidation of Penny
 
+> **Application Development** · 2026.09 이후 기록 · 개인 100%
+
+## Project at a glance
+
+| 항목 | 내용 |
+|---|---|
+| 목표 | 금융 개념을 게임으로 구현하고 플레이 이벤트를 기록·분석 |
+| 결과 / 구현 범위 | 6개 챕터 · 29개 방 · 16종 차트 토템 (구현 규모) |
+| 기술 | JavaScript · Event Logging · Node.js Tests |
+| 참여 | 2026.09 이후 기록 · 개인 100% (본인 확인 기준; AI 도구 활용과 구분) |
+
+[포트폴리오 아카이브](https://ryemso.github.io/Portpolio/#archive)
+
+---
+
 금융 개념을 전투와 성장으로 구현한 2D 횡스크롤 액션 로그라이트 브라우저 프로토타입.
 기준 저장소: https://github.com/ryemso/The-Liquidation-of-Penny
 
